@@ -49,6 +49,15 @@ const Navbar = () => {
                     Contact
                 </NavLink>
             </li>
+            <li>
+                <button
+                    onClick={toggleTheme}
+                    className="btn btn-outline btn-sm md:hidden"
+                    title="Change Theme"
+                >
+                    Theme: {theme}
+                </button>
+            </li>
         </>
     );
 
@@ -78,7 +87,7 @@ const Navbar = () => {
 
                     <ul
                         tabIndex={0}
-                        className="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-100 rounded-box w-52"
+                        className="menu menu-sm dropdown-content mt-3 z[1] p-2 shadow bg-base-100 rounded-box w-52"
                     >
                         {navlinks}
                     </ul>
@@ -102,7 +111,7 @@ const Navbar = () => {
                 {/* Theme Switch Button */}
                 <button
                     onClick={toggleTheme}
-                    className="btn btn-outline btn-sm"
+                    className="btn btn-outline btn-sm hidden sm:inline-flex"
                     title="Change Theme"
                 >
                     Theme: {theme}

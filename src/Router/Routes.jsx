@@ -6,6 +6,7 @@ import RootLayout from "../Layout/RootLayout";
 import Welcome from "../pages/Admin/dashboard/Welcome";
 import { Users } from "lucide-react";
 import AllUsers from "../pages/Admin/dashboard/AllUsers";
+import UserDashBoardLayout from "../Layout/UserDashBoardLayout";
 
 const router = createBrowserRouter([
     {
@@ -31,6 +32,16 @@ const router = createBrowserRouter([
             {
                 path:'/admin/users',
                 element:<AllUsers/>
+            }
+        ]
+    },
+    {
+        path:'/user',
+        element:<UserDashBoardLayout/>,
+        errorElement:<NotFound/>,
+        children:[
+            {
+                
             }
         ]
     }
