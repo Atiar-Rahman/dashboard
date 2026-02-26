@@ -3,11 +3,9 @@ import { Outlet, NavLink } from "react-router-dom";
 import {
     Menu,
     X,
-    LayoutDashboard,
-    Users,
-    Settings,
     LogOut
 } from "lucide-react";
+import MenuItems from "../pages/Admin/dashboard/MenuItems";
 
 const AdminDashBoardLayout = () => {
     const [isOpen, setIsOpen] = useState(false);
@@ -48,46 +46,7 @@ const AdminDashBoardLayout = () => {
 
                 {/* Nav Links */}
                 <nav className="flex-1 p-4 space-y-2 overflow-y-auto">
-
-                    <NavLink
-                        to="/"
-                        className={({ isActive }) =>
-                            `flex items-center gap-3 p-2 rounded transition ${isActive
-                                ? "bg-gray-800 text-white"
-                                : "hover:bg-gray-800 hover:text-white"
-                            }`
-                        }
-                    >
-                        <LayoutDashboard size={18} />
-                        Dashboard
-                    </NavLink>
-
-                    <NavLink
-                        to="/admin/users"
-                        className={({ isActive }) =>
-                            `flex items-center gap-3 p-2 rounded transition ${isActive
-                                ? "bg-gray-800 text-white"
-                                : "hover:bg-gray-800 hover:text-white"
-                            }`
-                        }
-                    >
-                        <Users size={18} />
-                        Users
-                    </NavLink>
-
-                    <NavLink
-                        to="/admin/settings"
-                        className={({ isActive }) =>
-                            `flex items-center gap-3 p-2 rounded transition ${isActive
-                                ? "bg-gray-800 text-white"
-                                : "hover:bg-gray-800 hover:text-white"
-                            }`
-                        }
-                    >
-                        <Settings size={18} />
-                        Settings
-                    </NavLink>
-
+                   <MenuItems/>
                 </nav>
 
                 {/* Bottom Sign Out Button */}
